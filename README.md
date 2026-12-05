@@ -5,6 +5,8 @@ Bai thuc hanh mon: Linux va lap trinh ma nguon mo.
 ## Thong tin sinh vien
 
 - Ho ten: Hạng A Vinh
+- Ma sinh vien: 2400166
+- Lop: K4818 - CNTT1
 
 ## Cau truc du an
 
