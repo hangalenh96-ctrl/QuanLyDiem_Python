@@ -2,6 +2,10 @@
 
 Bai thuc hanh mon: Linux va lap trinh ma nguon mo.
 
+## Thong tin sinh vien
+
+- Ho ten: Hạng A Vinh
+
 ## Cau truc du an
 
 ```
