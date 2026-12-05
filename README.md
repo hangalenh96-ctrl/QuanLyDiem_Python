@@ -47,4 +47,21 @@ git log --oneline
 git push -u origin main
 ```
 
+## Ket qua chay chuong trinh
+
+```
+DANH SACH SINH VIEN
+SV01 Nguyen An 7.75 Kha
+SV02 Tran Binh 6.75 Kha
+SV03 Le Chi 9.25 Gioi
+SV04 Pham Dung 5.5 Trung binh
+SV05 Hoang Giang 4.5 Yeu
+
+Sinh vien co diem cao nhat:
+SV03 Le Chi 9.25
+```
+
+Noi dung tren cung duoc luu trong `result/ketqua.txt`.
+Kiem tra: `python3 tests/test_main.py` -> `All tests passed!`
+
 Repository: https://github.com/hangalenh96-ctrl/QuanLyDiem_Python
